@@ -20,5 +20,5 @@ All of these four components are pluggable but currently ElasticActors supports 
 
 Read more details in the following pages
 
-[[What is ElasticActors?|]]
+[[What are ElasticActors?|]]
   
