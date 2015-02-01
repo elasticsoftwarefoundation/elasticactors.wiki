@@ -18,5 +18,7 @@ All of these four components are pluggable but currently ElasticActors supports 
 1. Message Bus: [RabbitMQ](http://www.rabbitmq.com/)
 1. Cluster Membership Protocol: [Shoal](https://shoal.java.net/)
 
+Read more details in the following pages
+
 [[What is ElasticActors?|]]
   
